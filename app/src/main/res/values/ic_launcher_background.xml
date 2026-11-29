@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Agent-க்கு #1D3587 | Distributor-க்கு #D32F2F | Customer-க்கு #00695C -->
+    <color name="ic_launcher_background">#1D3587</color>
+</resources>
